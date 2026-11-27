@@ -1,7 +1,8 @@
 name: 
   this is second workflow
 on: 
-  push
+  push:
+  workflow_dispatch:
 jobs:
   this-is-second-job:
     runs-on: ubuntu-latest
