@@ -1,0 +1,19 @@
+name: 
+  this is second workflow
+on: 
+  push
+jobs:
+  this-is-second-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: second-github-action
+        run: echo "Hello this is second github action"  
+      - name: by-action
+        run: echo "this is by action"
+  this-is-third-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: third-github-action
+        run: echo "Hello this is third github action"  
+      - name: by-action
+        run: echo "this is by action"
